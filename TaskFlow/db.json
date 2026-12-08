@@ -1,0 +1,13 @@
+{
+  "tasks": [
+    {
+      "title": "Learn Mearn Stack",
+      "description": "from scratch complete",
+      "priority": "High",
+      "status": "In Progress",
+      "dueDate": "2026-12-30",
+      "id": "Bh_6EH4GVFQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
